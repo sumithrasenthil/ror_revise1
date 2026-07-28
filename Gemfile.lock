@@ -187,7 +187,7 @@ GEM
     pg (1.6.3-x86_64-darwin)
     pg (1.6.3-x86_64-linux)
     pg (1.6.3-x86_64-linux-musl)
-    phonelib (0.10.21)
+    phonelib (0.10.23)
     pp (0.6.3)
       prettyprint
     prettyprint (0.2.0)
@@ -341,7 +341,7 @@ DEPENDENCIES
   debug
   kamal
   pg (~> 1.1)
-  phonelib (~> 0.10.21)
+  phonelib (~> 0.10.23)
   puma (>= 5.0)
   rails (~> 8.0.3)
   rubocop-rails-omakase
