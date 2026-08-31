@@ -48,6 +48,6 @@ end
 
 gem "bcrypt", "~> 3.1"
 
-gem "phonelib", "~> 0.10.21"
+gem "phonelib", "~> 0.10.27"
 
 gem "byebug", "~> 13.0"
